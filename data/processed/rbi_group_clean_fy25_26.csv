@@ -1,0 +1,13 @@
+Entity_Type,ATM_Debit_Card,Mobile_Electronic_Banking,Credit_Card,Loans_Advances,Deposit_Accounts,Pension,Remittance_Collection,Para_Banking,Notes_Coins,Other,Grand_Total
+Private Sector Banks,5892,19240,45068,33662,23864,107,1861,1146,161,12489,143490
+Public Sector Banks,9288,24629,3670,26824,27633,2324,2279,1576,359,17352,115934
+Payments Banks,339,4045,72,191,3309,6,50,54,10,1022,9098
+Small Finance Banks,153,813,1522,2445,1721,4,58,54,5,766,7541
+Foreign Banks,153,495,4019,1181,1107,2,115,25,2,410,7509
+Co-operative Banks,112,362,68,1682,842,16,76,36,8,989,4191
+Regional Rural Banks,231,414,31,1182,783,47,53,67,12,640,3460
+Local Area Banks,0,2,0,6,4,0,1,0,0,3,16
+Non-Banking Financial Companies,0,0,11284,45909,0,0,0,0,0,5769,62962
+Non-Bank Payment System Participants,0,4841,0,0,0,0,0,0,0,2532,7373
+Credit Information Companies,0,0,285,4617,0,0,0,0,0,612,5514
+OTHERS,36,54,24,305,74,0,3,9,0,262,767

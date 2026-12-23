@@ -1,0 +1,230 @@
+check Jul-2025: rows=50 scale=decimal x100 title=' (Jul'25)' vol=20,237.66
+check Feb-2026: rows=50 scale=percent title=' (Feb'26)' vol=21,627.25
+check May-2025: rows=50 scale=decimal x100 title=' (May'25)' vol=19,338.55
+check Apr-2025: rows=50 scale=decimal x100 title=' (Apr'25)' vol=18,881.74
+check Dec-2025: rows=50 scale=percent title=' (Dec'25)' vol=22,863.81
+check Sep-2025: rows=50 scale=percent title=' (Sep'25)' vol=20,451.76
+check Nov-2025: rows=50 scale=percent title=' (Nov'25)' vol=21,490.42
+check Mar-2026: rows=50 scale=percent title=' (Mar'26)' vol=24,414.67
+check Jun-2025: rows=50 scale=decimal x100 title=' (Jun'25)' vol=19,043.03
+check Aug-2025: rows=50 scale=percent title=' (Aug'25)' vol=20,775.37
+check Oct-2025: rows=50 scale=percent title=' (Oct'25)' vol=21,645.43
+check Jan-2026: rows=50 scale=percent title=' (Jan'26)' vol=22,960.14
+check excluded non-bank rows: {'Tri O Tech Solutions Private Limited': 12, 'One MobiKwik Systems Limited': 1}
+check banks per group:
+ Entity_Group
+Co-operative Banks       1
+Foreign Banks            2
+Payments Banks           5
+Private Sector Banks    17
+Public Sector Banks     12
+Regional Rural Banks    12
+Small Finance Banks      5
+Name: Bank_Name, dtype: int64
+check bank rows with zero/blank reversal count: 0
+
+=== TOP 25 BY VOLUME ===
+                                     Tier  Months  Volume_Mn  TD_Pct  BD_Pct  Rev_Fail_Pct  Rev_Fail_Pct_volwtd  Est_TD_Mn  Est_Unreversed_Mn  TD_Rank  RevFail_Rank
+Bank_Name                                                                                                                                                          
+State Bank of India               Tier 1    12.0   65114.30    0.42    6.85          6.47                 6.43     274.11              13.40        7            20
+HDFC Bank Ltd.                    Tier 1    12.0   18877.90    0.04    5.28          5.56                 4.51       7.88               2.33       24            21
+Bank of Baroda                    Tier 2    12.0   16823.03    0.08    9.63          2.26                 2.22      12.75               1.28       23            25
+Union Bank of India               Tier 2    12.0   15095.25    0.24    7.85         17.65                16.24      36.31               8.80       14             8
+Punjab National Bank              Tier 1    12.0   13678.68    0.29    9.48          8.56                 7.13      39.55               4.93       11            18
+Kotak Mahindra Bank               Tier 1    12.0   12019.85    0.08    8.57         15.14                16.03       9.47               5.13       22            12
+Canara Bank                       Tier 2    12.0   11932.51    0.33    7.67         16.97                16.38      38.93               6.81        9             9
+Axis Bank Ltd.                    Tier 1    12.0   11236.90    0.03    5.44          4.64                 4.16       3.82               1.15       25            23
+ICICI Bank Ltd.                   Tier 1    12.0    8841.08    0.11    4.14          7.12                 6.07      10.05               1.27       18            19
+India Post Payments Bank Limited  Tier 3    12.0    8372.11    0.57   14.01         14.32                14.10      47.99               6.99        5            14
+Indian Bank                       Tier 2    12.0    8034.54    0.16    8.08         21.32                23.73      12.81               4.99       16             4
+Airtel Payments Bank Limited      Tier 3    12.0    7838.08    0.24   17.40          5.23                 5.22      18.65               2.28       15            22
+Bank Of India                     Tier 2    12.0    7564.78    1.00    7.01         26.59                23.75      75.67              10.46        2             2
+Indian Overseas Bank              Tier 2    12.0    4115.94    0.51    7.38         19.79                17.24      20.79               3.40        6             5
+Central Bank of India             Tier 2    12.0    3872.76    0.70    9.46         15.58                15.04      27.20               3.16        4            11
+UCO Bank                          Tier 2    12.0    3457.10    0.25    9.84         13.06                12.52       8.70               1.84       13            16
+Federal Bank Ltd.                 Tier 2    12.0    3203.63    0.10    7.36          3.68                 3.36       3.35               0.26       20            24
+Fino Payments Bank Ltd.           Tier 3    12.0    2813.50    0.77   15.97         15.71                15.31      21.65               2.43        3            10
+Bank of Maharashtra               Tier 2    12.0    2693.52    0.13    7.00         14.13                13.65       3.49               1.14       17            15
+Indusind Bank Ltd.                Tier 2    12.0    2626.79    0.29   11.21         24.66                24.71       7.57               2.83       12             3
+IDBI Bank Ltd.                    Tier 2    12.0    2485.46    0.34    6.59         19.20                18.89       8.44               1.60        8             6
+Yes Bank Ltd.                     Tier 2    12.0    2110.68    0.11    8.70         15.00                15.16       2.24               0.60       19            13
+Karnataka Bank                    Tier 2    12.0    1758.89    0.30    8.05         18.41                15.15       5.22               1.15       10             7
+IDFC Bank Ltd.                    Tier 2    12.0    1498.48    0.10    7.01         10.89                10.74       1.49               0.41       21            17
+The Jammu & Kashmir Bank Limited  Tier 2    12.0    1215.01    1.19    6.64         55.37                46.76      14.51               5.40        1             1
+
+=== TIERS ===
+                            Months   Volume_Mn  TD_Pct  BD_Pct  Reversal_Count_Mn  Rev_Fail_Pct  Rev_Fail_Pct_volwtd  Est_TD_Mn  Est_Unreversed_Mn
+Tier                                                                                                                                             
+Other (RRB/Co-op/Foreign)    12.0    4864.293   2.022   9.013              39.47        43.619               36.484     98.365             17.216
+Tier 1                       12.0  129768.713   0.266   6.751             383.18         7.362                6.891    344.877             28.211
+Tier 2                       12.0   94129.476   0.323   8.171             339.61        16.940               14.746    303.696             57.531
+Tier 3                       12.0   23296.153   0.518  14.908             136.39        11.897               11.479    120.611             16.227
+
+=== TIER 2 (12 months) ===
+                                   Volume_Mn  TD_Pct  BD_Pct  Rev_Fail_Pct  Rev_Fail_Pct_volwtd  Est_TD_Mn  Est_Unreversed_Mn
+Bank_Name                                                                                                                   
+Bank Of India                       7564.78    1.00    7.01         26.59                23.75      75.67              10.46
+Canara Bank                        11932.51    0.33    7.67         16.97                16.38      38.93               6.81
+Union Bank of India                15095.25    0.24    7.85         17.65                16.24      36.31               8.80
+Central Bank of India               3872.76    0.70    9.46         15.58                15.04      27.20               3.16
+Indian Overseas Bank                4115.94    0.51    7.38         19.79                17.24      20.79               3.40
+The Jammu & Kashmir Bank Limited    1215.01    1.19    6.64         55.37                46.76      14.51               5.40
+Indian Bank                         8034.54    0.16    8.08         21.32                23.73      12.81               4.99
+Bank of Baroda                     16823.03    0.08    9.63          2.26                 2.22      12.75               1.28
+UCO Bank                            3457.10    0.25    9.84         13.06                12.52       8.70               1.84
+IDBI Bank Ltd.                      2485.46    0.34    6.59         19.20                18.89       8.44               1.60
+Punjab and Sind Bank                 720.31    1.15    9.54         26.57                22.39       8.29               1.25
+Indusind Bank Ltd.                  2626.79    0.29   11.21         24.66                24.71       7.57               2.83
+Karnataka Bank                      1758.89    0.30    8.05         18.41                15.15       5.22               1.15
+Bandhan Bank Ltd.                   1106.48    0.44    4.94         12.21                10.69       4.82               0.65
+Tamilnad Mercantile Bank Limited     688.09    0.53    7.36         23.86                21.68       3.65               0.51
+Bank of Maharashtra                 2693.52    0.13    7.00         14.13                13.65       3.49               1.14
+Karur Vysya Bank                    1150.35    0.30    7.19         17.26                16.26       3.44               0.59
+Federal Bank Ltd.                   3203.63    0.10    7.36          3.68                 3.36       3.35               0.26
+Yes Bank Ltd.                       2110.68    0.11    8.70         15.00                15.16       2.24               0.60
+RBL Bank Ltd.                        385.19    0.40    7.00         27.95                26.77       1.54               0.30
+IDFC Bank Ltd.                      1498.48    0.10    7.01         10.89                10.74       1.49               0.41
+The South Indian Bank Limited        905.57    0.15    5.42          4.93                 3.55       1.33               0.09
+City Union Bank                      685.13    0.16    7.99          1.70                 1.68       1.13               0.03
+
+=== MONTHLY (panel = 45 banks present all 12 months) ===
+             Volume_Mn  TD_Pct  Panel_TD_Pct  Rev_Fail_Pct  Panel_Rev_Fail_Pct  Est_TD_Mn
+Month                                                                                   
+2025-04-01  18782.150   0.381         0.371        19.776              19.252     71.563
+2025-05-01  19228.490   0.233         0.224        13.185              12.281     44.799
+2025-06-01  18930.590   0.346         0.336        13.938              13.606     65.475
+2025-07-01  20113.110   0.434         0.423        23.474              22.984     87.340
+2025-08-01  20640.447   0.547         0.520        18.100              17.201    112.818
+2025-09-01  20312.626   0.421         0.388        16.496              15.368     85.526
+2025-10-01  21500.390   0.324         0.311        10.567               9.788     69.726
+2025-11-01  21341.710   0.361         0.344        11.778              11.043     77.007
+2025-12-01  22705.920   0.413         0.394        11.400              10.426     93.690
+2026-01-01  22775.570   0.267         0.262         8.901               8.822     60.863
+2026-02-01  21479.630   0.203         0.172        10.054               8.852     43.629
+2026-03-01  24248.001   0.227         0.187         8.811               7.237     55.113
+Oct-Dec                Oct-Dec                TD=0.367 RevFail=11.29
+Oct-Dec                rest                   TD=0.336 RevFail=13.96
+Sep-Nov (sensitivity)  Sep-Nov (sensitivity)  TD=0.368 RevFail=12.90
+Sep-Nov (sensitivity)  rest                   TD=0.336 RevFail=13.38
+median of monthly TD: Oct-Dec 0.361 | rest 0.346
+
+check Table036 GRAND TOTAL = 367,855: PASS
+check column totals mismatches: {}
+check row total mismatches: {}
+check Table035 FY2023_24: parts=293,924 printed total=293,924
+check Table035 FY2024_25: parts=296,321 printed total=296,321
+check Table035 FY2025_26: parts=367,855 printed total=367,855
+check Table037 Complaints against banks                      25-26 parts=291,239 total=291,239
+check Table037 Complaints against NBFCs                      25-26 parts=62,962 total=62,962
+check Table037 Complaints against NBPSPs                     25-26 parts=7,373 total=7,373
+check Table037 Complaints against Credit Information Compani 25-26 parts=5,514 total=5,514
+check 035 vs 036: all matching
+
+=== GROUP JOIN ===
+                       Volume_Mn  TD_Pct  BD_Pct  Reversal_Count_Mn  Rev_Fail_Pct  Rev_Fail_Pct_volwtd  Est_TD_Mn  Est_Unreversed_Mn  Banks_In_NPCI_Data  Mobile_Electronic_Banking  Grand_Total  Mobile_Complaints_per_Bn_UPI
+Entity_Group                                                                                                                                                                                                                 
+Co-operative Banks       369.77    0.42    5.21               1.01         19.39                17.85       1.54               0.20                   1                        362         4191                        978.98
+Foreign Banks            503.58    0.27    6.61               1.36         18.66                17.05       1.37               0.25                   2                        495         7509                        982.96
+Payments Banks         20531.06    0.53   15.77             124.71         11.17                10.84     108.84              13.93                   5                       4045         9098                        197.02
+Private Sector Banks   70795.46    0.13    6.39             184.24         13.18                 9.78      89.96              24.29                  17                      19240       143490                        271.77
+Public Sector Banks   153102.72    0.36    7.79             538.55         11.41                10.38     558.61              61.45                  12                      24629       115934                        160.87
+Regional Rural Banks    3990.94    2.39    9.67              37.10         45.19                40.66      95.46              16.77                  12                        414         3460                        103.73
+Small Finance Banks     2765.09    0.43    8.54              11.68         19.67                16.26      11.77               2.30                   5                        813         7541                        294.02
+corr TD_Pct vs Mobile_Electronic_Banking [all 7]: pearson=-0.36 spearman=-0.39
+corr TD_Pct vs Mobile_Electronic_Banking [PSB/Pvt/Pay/SFB]: pearson=-0.63 spearman=-0.60
+corr TD_Pct vs Mobile_Complaints_per_Bn_UPI [all 7]: pearson=-0.38 spearman=-0.50
+corr TD_Pct vs Mobile_Complaints_per_Bn_UPI [PSB/Pvt/Pay/SFB]: pearson=-0.36 spearman=0.00
+corr Rev_Fail_Pct vs Mobile_Electronic_Banking [all 7]: pearson=-0.49 spearman=-0.71
+corr Rev_Fail_Pct vs Mobile_Electronic_Banking [PSB/Pvt/Pay/SFB]: pearson=-0.58 spearman=-0.40
+corr Rev_Fail_Pct vs Mobile_Complaints_per_Bn_UPI [all 7]: pearson=-0.14 spearman=0.07
+corr Rev_Fail_Pct vs Mobile_Complaints_per_Bn_UPI [PSB/Pvt/Pay/SFB]: pearson=0.81 spearman=0.80
+
+=== TIER 2: H1 vs H2 ===
+                                      TD_Pct            Rev_Fail_Pct             Est_TD_Mn            Est_Unreversed_Mn           
+                                 H1 Apr-Sep H2 Oct-Mar   H1 Apr-Sep H2 Oct-Mar H1 Apr-Sep H2 Oct-Mar        H1 Apr-Sep H2 Oct-Mar
+Bandhan Bank Ltd.                      0.41       0.46        10.15      13.56       2.19       2.63              0.21       0.44
+Bank Of India                          1.71       0.37        41.02      10.41      60.63      15.04              8.53       1.93
+Bank of Baroda                         0.09       0.06         2.71       1.98       7.00       5.75              0.58       0.70
+Bank of Maharashtra                    0.13       0.13        15.81      12.81       1.58       1.91              0.56       0.58
+Canara Bank                            0.24       0.40        18.13      16.22      13.16      25.77              2.85       3.96
+Central Bank of India                  0.70       0.70        15.24      15.77      11.91      15.29              1.12       2.04
+City Union Bank                        0.17       0.16         2.66       1.01       0.56       0.56              0.02       0.01
+Federal Bank Ltd.                      0.15       0.06         6.13       1.61       2.31       1.04              0.20       0.06
+IDBI Bank Ltd.                         0.41       0.27        16.20      21.95       4.95       3.49              0.65       0.95
+IDFC Bank Ltd.                         0.08       0.11        12.47       9.61       0.57       0.92              0.21       0.20
+Indian Bank                            0.17       0.15        41.17       9.52       6.10       6.71              3.59       1.40
+Indian Overseas Bank                   0.44       0.56        28.26      14.39       8.30      12.50              1.89       1.51
+Indusind Bank Ltd.                     0.26       0.32        28.39      22.07       3.20       4.37              1.34       1.50
+Karnataka Bank                         0.39       0.21        33.07       6.36       3.29       1.94              0.93       0.22
+Karur Vysya Bank                       0.41       0.20        19.91      14.93       2.27       1.18              0.32       0.27
+Punjab and Sind Bank                   0.89       1.39        25.36      27.45       3.04       5.25              0.50       0.75
+RBL Bank Ltd.                          0.49       0.31        31.29      23.79       0.96       0.58              0.19       0.11
+Tamilnad Mercantile Bank Limited       0.56       0.50        31.68      17.06       1.82       1.84              0.31       0.19
+The Jammu & Kashmir Bank Limited       1.80       0.62        72.38      31.79      10.60       3.90              4.10       1.30
+The South Indian Bank Limited          0.19       0.11         7.11       2.75       0.79       0.54              0.06       0.02
+UCO Bank                               0.38       0.14        19.22       8.45       6.04       2.67              1.16       0.68
+Union Bank of India                    0.28       0.21        20.69      15.44      19.93      16.39              4.34       4.46
+Yes Bank Ltd.                          0.10       0.11        16.46      13.81       1.07       1.17              0.29       0.30
+Jan-Mar 26 Tier 2                 TD=0.19 RevFail=10.39 unreversed=11.13
+Jan-Mar 26 All banks              TD=0.23 RevFail=9.24 unreversed=27.57
+Jan-Mar 26 Union Bank of India    TD=0.15 RevFail=13.36 unreversed=2.14
+Jan-Mar 26 Canara Bank            TD=0.30 RevFail=14.63 unreversed=1.96
+Jan-Mar 26 Bank Of India          TD=0.36 RevFail=9.93 unreversed=1.03
+Jan-Mar 26 Bank of Baroda         TD=0.04 RevFail=2.14 unreversed=0.44
+Jan-Mar 26 Indusind Bank Ltd.     TD=0.21 RevFail=18.32 unreversed=0.68
+Jan-Mar 26 Indian Bank            TD=0.11 RevFail=11.10 unreversed=0.89
+All banks FY: TD=0.344 BD=8.08 RevFail=13.26 est_TD=867.5 unreversed=119.2
+Tier 2 FY: TD=0.323 BD=8.17 RevFail=16.94 est_TD=303.7 unreversed=57.5
+
+=== CLEANING LOG: name variants merged ===
+AU Small Finance Bank <= ['AU Small Finance Bank', 'AU small Finance Bank', 'Au Small Finance Bank']
+Bandhan Bank Ltd. <= ['BANDHAN BANK LIMITED', 'Bandhan Bank Limited', 'Bandhan Bank limited']
+Bank of Baroda <= ['Bank Of Baroda', 'Bank of Baroda']
+Bank of Maharashtra <= ['Bank Of Maharashtra', 'Bank of Maharashtra']
+Central Bank of India <= ['Central Bank Of India', 'Central Bank of India']
+Chaitanya Godavari Grameena Bank <= ['CHAITANYA GODAVARI GRAMEENA BANK', 'Chaitanya Godavari Grameena Bank']
+DBS Bank India Limited <= ['DBS Bank India Limited', 'Dbs Bank India Limited']
+ESAF Small Finance Bank Ltd <= ['ESAF SMALL FINANCE BANK LTD', 'ESAF Small Finance Bank Ltd', 'Esaf Small Finance Bank Ltd']
+Equitas Small Finance Bank <= ['EQUITAS SMALL FINANCE BANK', 'Equitas Small Finance Bank']
+HDFC Bank Ltd. <= ['HDFC Bank Ltd.', 'Hdfc Bank Ltd.']
+ICICI Bank Ltd. <= ['ICICI Bank Ltd.', 'Icici Bank Ltd.']
+IDBI Bank Ltd. <= ['IDBI Bank Ltd.', 'Idbi Bank Ltd.']
+IDFC Bank Ltd. <= ['IDFC Bank Ltd.', 'Idfc Bank Ltd.']
+India Post Payments Bank Limited <= ['INDIA POST PAYMENTS BANK LIMITED', 'India Post Payments Bank Limited', 'India Post Payments Bank Limited\xa0']
+JIO Payments Bank Ltd <= ['JIO PAYMENTS BANK LTD', 'JIO Payments Bank Ltd', 'Jio Payments Bank Ltd']
+Kerala Gramin Bank <= ['KERALA GRAMIN BANK', 'Kerala Gramin Bank']
+NSDL Payments Bank Limited <= ['NSDL Payments Bank Limited', 'Nsdl Payments Bank Limited']
+Punjab and Sind Bank <= ['Punjab And Sind Bank', 'Punjab and Sind Bank']
+RBL Bank Ltd. <= ['RBL Bank Ltd.', 'Rbl Bank Ltd.']
+Saraswat Co-operative Bank <= ['Saraswat Co-Operative Bank', 'Saraswat Co-operative Bank']
+Sarva Haryana Gramin Bank <= ['SARVA HARYANA GRAMIN BANK', 'Sarva Haryana Gramin Bank']
+Slice Small Finance Bank (formerly North East SFB) <= ['North East Small Finance Bank Ltd', 'Slice Small Finance Bank Limited', 'Slice Small Finance Bank Limited(North East Small Finance Bank Limited) ']
+State Bank of India <= ['State Bank Of India', 'State Bank of India']
+Telangana Grameena Bank <= ['TELANGANA GRAMEENA BANK', 'Telangana Grameena Bank']
+UCO Bank <= ['UCO Bank', 'Uco Bank']
+Ujjivan Small Finance Bank Limited <= ['UJJIVAN SMALL FINANCE BANK LIMITED', 'Ujjivan Small Finance Bank Limited']
+Union Bank of India <= ['Union Bank Of India', 'Union Bank of India']
+banks with fewer than 12 months: {'Baroda U.P. Bank': 8, 'Rajasthan Marudhara Gramin Bank': 9, 'Slice Small Finance Bank (formerly North East SFB)': 8, 'Uttar Pradesh Gramin Bank': 3, 'Andhra Pragathi Grameena Bank': 6, 'Rajasthan Gramin Bank': 3, 'Chaitanya Godavari Grameena Bank': 3, 'Standard Chartered Bank': 5, 'Andhra Pradesh Grameena Bank': 2}
+RRB note: One State One RRB took effect 01-May-2025; legacy and merged names both appear and are kept as reported (not restated).
+
+=== WORST 5 OF ALL BANKS by TD_Pct ===
+                                        Entity_Group  Months   Volume_Mn    TD_Pct  Rev_Fail_Pct  Est_Unreversed_Mn
+Bank_Name                                                                                                         
+Baroda U.P. Bank               Regional Rural Banks     8.0  454.368946  5.973916     56.908908           4.689294
+Uttar Pradesh Gramin Bank      Regional Rural Banks     3.0  197.890000  4.046316     53.504321           1.535574
+Andhra Pragathi Grameena Bank  Regional Rural Banks     6.0  181.834167  3.835968     49.418198           0.849993
+Rajasthan Gramin Bank          Regional Rural Banks     3.0  151.800000  2.362050     45.322994           0.711571
+Karnataka Gramin Bank          Regional Rural Banks    12.0  521.271796  1.895349     41.020373           1.870529
+
+=== WORST 5 OF ALL BANKS by Rev_Fail_Pct ===
+                                           Entity_Group  Months    Volume_Mn    TD_Pct  Rev_Fail_Pct  Est_Unreversed_Mn
+Bank_Name                                                                                                             
+Baroda U.P. Bank                  Regional Rural Banks     8.0   454.368946  5.973916     56.908908           4.689294
+The Jammu & Kashmir Bank Limited  Private Sector Banks    12.0  1215.010600  1.193862     55.368463           5.403962
+Uttar Pradesh Gramin Bank         Regional Rural Banks     3.0   197.890000  4.046316     53.504321           1.535574
+Maharashtra Gramin Bank           Regional Rural Banks    12.0   448.555385  1.889936     50.150616           1.384157
+Andhra Pragathi Grameena Bank     Regional Rural Banks     6.0   181.834167  3.835968     49.418198           0.849993
+Oct-Dec 2025: TD=0.367 RevFail=11.29
+Jan-Mar 2026: TD=0.233 RevFail=9.24
+Top 6 by volume: RevFail=8.02
+Next 19 by volume: RevFail=16.00

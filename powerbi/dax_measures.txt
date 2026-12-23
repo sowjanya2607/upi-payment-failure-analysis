@@ -1,0 +1,46 @@
+// Tables: Bank = bank_ranking_top25, Monthly = monthly_trend, Grp = joined_group_summary
+// Percent columns are already 0-100. Format % measures as 0.00"%". Create one measure at a time.
+
+TD_Pct_Weighted =
+IF ( ISFILTERED ( Bank ),
+    DIVIDE ( SUMX ( Bank, Bank[TD_Pct] * Bank[Volume_Mn] ), SUM ( Bank[Volume_Mn] ) ),
+    DIVIDE ( SUMX ( Monthly, Monthly[TD_Pct] * Monthly[Volume_Mn] ), SUM ( Monthly[Volume_Mn] ) ) )
+
+// Bank file has no reversal count, so it is derived: unreversed / failure rate
+Rev_Fail_Weighted =
+IF ( ISFILTERED ( Bank ),
+    DIVIDE ( 100 * SUM ( Bank[Est_Unreversed_Mn] ),
+        SUMX ( Bank, DIVIDE ( Bank[Est_Unreversed_Mn], Bank[Rev_Fail_Pct] / 100 ) ) ),
+    DIVIDE ( SUMX ( Monthly, Monthly[Rev_Fail_Pct] * Monthly[Reversal_Count_Mn] ), SUM ( Monthly[Reversal_Count_Mn] ) ) )
+
+Total_Unreversed_Mn =
+IF ( ISFILTERED ( Bank ), SUM ( Bank[Est_Unreversed_Mn] ), SUM ( Monthly[Est_Unreversed_Mn] ) )
+
+Union_Rev_Fail =
+CALCULATE ( [Rev_Fail_Weighted], REMOVEFILTERS ( Bank ), Bank[Bank_Name] = "Union Bank of India" )
+
+Bank_Highlight_Color =
+SWITCH ( TRUE (),
+    SELECTEDVALUE ( Bank[Bank_Name] ) = "Union Bank of India", "#D9534F",
+    SELECTEDVALUE ( Bank[Tier] ) = "Tier 1", "#1B365D",
+    "#94A3B8" )
+
+Month_Color =
+IF ( MONTH ( SELECTEDVALUE ( Monthly[Month] ) ) IN { 10, 11, 12 }, "#1B365D", "#94A3B8" )
+
+Card_Scope = IF ( ISFILTERED ( Bank ), "Selected banks (top 25 only)", "All banks" )
+
+Volume_Bn = DIVIDE ( SUM ( Monthly[Volume_Mn] ), 1000 ) 
+
+Short_Name =
+SWITCH ( Bank[Bank_Name],
+    "State Bank of India", "SBI",
+    "Union Bank of India", "Union Bank",
+    "The Jammu & Kashmir Bank Limited", "J&K Bank",
+    "HDFC Bank Ltd.", "HDFC",
+    "ICICI Bank Ltd.", "ICICI",
+    "Punjab National Bank", "PNB",
+    SUBSTITUTE ( SUBSTITUTE ( Bank[Bank_Name], " Ltd.", "" ), " Limited", "" ) ) 
+
+Bar_Custom_Label = FORMAT ( SUM ( Grp[Mobile_Complaints_per_Bn_UPI] ), "0" ) & "  (reversal failure " & FORMAT ( AVERAGE ( Grp[Rev_Fail_Pct] ), "0.0" ) & "%)"
+

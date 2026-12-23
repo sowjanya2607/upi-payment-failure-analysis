@@ -1,0 +1,12 @@
+{"name":"UPI Executive",
+"dataColors":["#1B365D","#94A3B8","#D9534F"],
+"background":"#FFFFFF","foreground":"#1B365D","tableAccent":"#1B365D",
+"textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":12,"color":"#1B365D"},
+"label":{"fontFace":"Segoe UI","fontSize":9,"color":"#475569"},
+"callout":{"fontFace":"Segoe UI","fontSize":28,"color":"#1B365D"},
+"header":{"fontFace":"Segoe UI Semibold","fontSize":11,"color":"#1B365D"}},
+"visualStyles":{"*":{"*":{
+"background":[{"show":true,"color":{"solid":{"color":"#FFFFFF"}},"transparency":0}],
+"border":[{"show":true,"color":{"solid":{"color":"#E2E8F0"}},"radius":8}],
+"title":[{"show":true,"fontFamily":"Segoe UI Semibold","fontSize":12,"fontColor":{"solid":{"color":"#1B365D"}}}]}},
+"page":{"*":{"background":[{"color":{"solid":{"color":"#F4F6F9"}},"transparency":0}]}}}}
